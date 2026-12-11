@@ -1,11 +1,19 @@
 {
   "expo": {
-    "name": "Simple_App",
-    "slug": "Simple_App",
+    "name": "Little Reminder",
+    "slug": "little-reminder",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "defaultChannel": "reminders"
+        }
+      ]
+    ],
     "ios": {
       "supportsTablet": true
     },
@@ -16,10 +24,16 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.anonymous.littlereminder"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "cfcc2a4c-5258-431f-b5e5-c30d9c83e15b"
+      }
     }
   }
 }
